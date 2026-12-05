@@ -1,0 +1,3 @@
+method,clusters_tested,median_ratio,more_uniform,significant_clusters,significant_pct
+HCM,49,0.6959273781825929,37,25,51.02040816326531
+HDBSCAN,54,0.817313229016101,40,27,50.0
