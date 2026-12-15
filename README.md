@@ -4,3 +4,4 @@ Upload files
 ----proper_catalog24.dat: published proper elements (Nesvorný et al. 2024), used only as a reference.
 ----nbody_proper_elements.csv: precomputed 1-Myr N-body proper elements for 100 asteroids (validation only).
 Run asteroid_families_lean.ipynb
+if you do not have proper_catalog24.dat due to size change program to use proper25 file
